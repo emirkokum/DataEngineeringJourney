@@ -1,0 +1,132 @@
+# =========================
+# OS / Editor Files
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# JetBrains
+.idea/
+
+# Vim
+*.swp
+*.swo
+
+# =========================
+# Python
+# =========================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Pytest
+.pytest_cache/
+
+# Mypy
+.mypy_cache/
+
+# Ruff
+.ruff_cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# =========================
+# Environment Variables
+# =========================
+
+.env
+.env.*
+!.env.example
+
+# =========================
+# Logs
+# =========================
+
+*.log
+
+# =========================
+# Obsidian
+# =========================
+
+# Workspace kişisel ayarlar
+.obsidian/workspace.json
+
+# Cache
+.obsidian/cache/
+
+# İstersen tüm obsidian configlerini ignore etmek için:
+# .obsidian/
+
+# =========================
+# Airflow
+# =========================
+
+airflow/logs/
+airflow/airflow.db
+airflow/*.pid
+
+# =========================
+# dbt
+# =========================
+
+dbt/target/
+dbt/dbt_packages/
+dbt/logs/
+
+# =========================
+# Mac/Linux Temp
+# =========================
+
+tmp/
+temp/
+
+# =========================
+# Secrets / Keys
+# =========================
+
+*.pem
+*.key
+secrets/
+credentials/
+
+# =========================
+# Data Files
+# =========================
+
+*.csv
+*.parquet
+*.feather
+*.duckdb
+*.sqlite
+*.db
+
+# Büyük raw data klasörü
+data/raw/
+
+# =========================
+# Terraform (ileride lazım olabilir)
+# =========================
+
+.terraform/
+*.tfstate
+*.tfstate.*
